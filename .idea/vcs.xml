@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Dynamic_events" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/calculator" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/creating_a_route" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/handlingeventswithusestates" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/toggle_app" vcs="Git" />
+  </component>
+</project>
